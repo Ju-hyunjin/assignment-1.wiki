@@ -5,4 +5,8 @@ p.s. 이거 사용법..저만 어렵나요ㅜ 뭐가 뭔지 하나도 몰것네!
 
 
 
-[](https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA2MTlfMTU5%2FMDAxNjg3MTYwMjg5ODUx.hH55kIjsMuXuoaTxJSZaqvEGjFBxf6pUc2lWI5W-eIwg.WSbdXtoj_Wu2Jhvaj9mmWGIoCLSoNXzSicM4eHbdQ-Ag.PNG.jena6551%2F%25B4%25D9%25BF%25EE%25B7%25CE%25B5%25E5.png&type=sc960_832)
+[image](https://github.com/Ju-hyunjin/assignment-1/assets/144122524/30028c12-f8d6-456e-a303-4d461b7fd69a)
+
+
+
+
