@@ -5,7 +5,7 @@ p.s. 이거 사용법..저만 어렵나요ㅜ 뭐가 뭔지 하나도 몰것네!
 
 
 
-[image](https://github.com/Ju-hyunjin/assignment-1/assets/144122524/30028c12-f8d6-456e-a303-4d461b7fd69a)
+![image](https://github.com/Ju-hyunjin/assignment-1/assets/144122524/30028c12-f8d6-456e-a303-4d461b7fd69a)
 
 
 
